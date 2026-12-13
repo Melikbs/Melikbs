@@ -1,6 +1,6 @@
 # Hi, I'm Melik 👋
 
-Full Stack & AI Developer based in Tunisia, focused on building robust back-end services, microservices architectures, and LLM-based agents.
+Full Stack & AI Developer based in Messina , Italy , focused on building robust back-end services, microservices architectures, and LLM-based agents.
 
 ---
 
